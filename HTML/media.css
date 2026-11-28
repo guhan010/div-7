@@ -1,0 +1,26 @@
+div {
+  background-color: red;
+  height: 100px;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div {
+    background-color: green;
+  }
+}
+@media (min-width: 567px) and (max-width: 768px) {
+  div {
+    background-color: blue;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1200px) {
+  div {
+    background-color: black;
+  }
+}
+@media (max-width: 567px) {
+  div {
+    background-color: yellow;
+  }
+}
